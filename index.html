@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Oleksandra Barylchuk</title>
+
+    <!-- іконки -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- LEFT -->
+    <aside class="left">
+
+        <div class="avatar"></div>
+
+        <h2>Profile</h2>
+        <p>
+            I am a university student studying Cybersecurity and interested in programming
+            and web development. I enjoy learning new technologies and improving my analytical
+            and technical skills. I also work as an English tutor and help students improve
+            their grammar, speaking and vocabulary.
+        </p>
+
+        <h2>Contact</h2>
+        <p><i class="fa-solid fa-envelope"></i> oleksandra.barylchuk.kb.2024@lpnu.ua</p>
+        <p><i class="fa-solid fa-phone"></i> +380 68 315 6969</p>
+        <p><i class="fa-solid fa-location-dot"></i> Lviv, Ukraine</p>
+
+        <h2>Skills</h2>
+
+        <div class="skill">
+            <span>HTML</span>
+            <div class="bar"><div style="width: 80%"></div></div>
+        </div>
+
+        <div class="skill">
+            <span>Python</span>
+            <div class="bar"><div style="width: 60%"></div></div>
+        </div>
+
+        <div class="skill">
+            <span>C#</span>
+            <div class="bar"><div style="width: 50%"></div></div>
+        </div>
+
+        <div class="skill">
+            <span>Git</span>
+            <div class="bar"><div style="width: 70%"></div></div>
+        </div>
+
+        <div class="skill">
+            <span>English</span>
+            <div class="bar"><div style="width: 90%"></div></div>
+        </div>
+
+    </aside>
+
+    <!-- RIGHT -->
+    <main class="right">
+
+        <header>
+            <h1>Oleksandra Barylchuk</h1>
+            <button onclick="toggleTheme()">Switch theme</button>
+        </header>
+
+        <section>
+            <h2>Education</h2>
+            <table>
+                <tr>
+                    <th>Year</th>
+                    <th>Institution</th>
+                    <th>Program</th>
+                </tr>
+                <tr>
+                    <td>2024 – Present</td>
+                    <td>National University Lviv Polytechnic</td>
+                    <td>Cybersecurity</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+            <p><strong>English Tutor</strong></p>
+            <p>2023 – Present</p>
+            <p>
+                Teaching English to students of different levels.
+                Preparing lessons, explaining grammar topics and helping
+                students develop speaking skills.
+            </p>
+        </section>
+
+        <!-- КОМЕНТАРІ НІКУДИ НЕ ЗНИКЛИ -->
+        <section>
+            <h2>Comments</h2>
+            <div id="comments"></div>
+        </section>
+
+        <footer id="footer"></footer>
+
+    </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-box">
+
+        <button class="close" onclick="closeModal()">×</button>
+
+        <form action="https://formspree.io/f/xyklpnro" method="POST">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Phone">
+            <textarea name="message" placeholder="Your message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
